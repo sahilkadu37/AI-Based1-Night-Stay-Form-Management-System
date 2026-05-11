@@ -1,0 +1,78 @@
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\Night form(project).exe
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\Night form(project).deps.json
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\Night form(project).runtimeconfig.json
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\Night form(project).dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\Night form(project).pdb
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\obj\Debug\net10.0-windows\Night_form_project_.Form1.resources
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\obj\Debug\net10.0-windows\Night_form_project_.Form2.resources
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\obj\Debug\net10.0-windows\Night form(project).csproj.GenerateResource.cache
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\obj\Debug\net10.0-windows\Night form(project).GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\obj\Debug\net10.0-windows\Night form(project).AssemblyInfoInputs.cache
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\obj\Debug\net10.0-windows\Night form(project).AssemblyInfo.cs
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\obj\Debug\net10.0-windows\Night form(project).csproj.CoreCompileInputs.cache
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\obj\Debug\net10.0-windows\Night form(project).dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\obj\Debug\net10.0-windows\refint\Night form(project).dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\obj\Debug\net10.0-windows\Night form(project).pdb
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\obj\Debug\net10.0-windows\Night form(project).genruntimeconfig.cache
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\obj\Debug\net10.0-windows\ref\Night form(project).dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\obj\Debug\net10.0-windows\Night form(project).csproj.AssemblyReference.cache
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\ExcelDataReader.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\ExcelDataReader.DataSet.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\obj\Debug\net10.0-windows\Night fo.E6650EFE.Up2Date
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\ClosedXML.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\ClosedXML.Parser.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\DocumentFormat.OpenXml.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\DocumentFormat.OpenXml.Framework.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\ExcelNumberFormat.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\RBush.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\SixLabors.Fonts.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\System.Windows.Forms.DataVisualization.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\System.Data.SqlClient.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.Internal.Logging.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\obj\Debug\net10.0-windows\Night_form_project_.Form3.resources
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\Flurl.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\Flurl.Http.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\Flurl.Http.Newtonsoft.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\bin\Debug\net10.0-windows\Newtonsoft.Json.dll
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\obj\Debug\net10.0-windows\Night_form_project_.Properties.Resources.resources
+C:\Users\hp\source\repos\Night form(project)\Night form(project)\obj\Debug\net10.0-windows\Night_form_project_.Form4.resources
